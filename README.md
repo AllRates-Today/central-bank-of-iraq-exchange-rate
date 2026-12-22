@@ -32,46 +32,46 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-17 by Central Bank of Iraq (the API currently flags this table as stale) — 57 rates. Updated 2026-12-22.</summary>
+<summary>Table as text: published 2026-12-21 by Central Bank of Iraq — 57 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | IQD | buy | 408.441 |
 | AED | IQD | reference | 411.164 |
 | AED | IQD | sell | 413.887 |
-| AUD | IQD | buy | 960.45 |
-| AUD | IQD | reference | 966.853 |
-| AUD | IQD | sell | 973.256 |
-| CAD | IQD | buy | 1038.134 |
-| CAD | IQD | reference | 1045.055 |
-| CAD | IQD | sell | 1051.976 |
-| CHF | IQD | buy | 1726.142 |
-| CHF | IQD | reference | 1737.649 |
-| CHF | IQD | sell | 1749.157 |
-| CNY | IQD | buy | 223.397 |
-| CNY | IQD | reference | 224.887 |
-| CNY | IQD | sell | 226.376 |
-| DKK | IQD | buy | 214.912 |
-| DKK | IQD | reference | 216.345 |
-| DKK | IQD | sell | 217.778 |
-| EUR | IQD | buy | 1606.65 |
-| EUR | IQD | reference | 1617.361 |
-| EUR | IQD | sell | 1628.072 |
-| GBP | IQD | buy | 1909.875 |
-| GBP | IQD | reference | 1922.608 |
-| GBP | IQD | sell | 1935.34 |
-| INR | IQD | buy | 16.279 |
-| INR | IQD | reference | 16.387 |
-| INR | IQD | sell | 16.496 |
+| AUD | IQD | buy | 971.1 |
+| AUD | IQD | reference | 977.574 |
+| AUD | IQD | sell | 984.048 |
+| CAD | IQD | buy | 1042.101 |
+| CAD | IQD | reference | 1049.048 |
+| CAD | IQD | sell | 1055.996 |
+| CHF | IQD | buy | 1730.842 |
+| CHF | IQD | reference | 1742.381 |
+| CHF | IQD | sell | 1753.92 |
+| CNY | IQD | buy | 223.616 |
+| CNY | IQD | reference | 225.107 |
+| CNY | IQD | sell | 226.598 |
+| DKK | IQD | buy | 214.835 |
+| DKK | IQD | reference | 216.267 |
+| DKK | IQD | sell | 217.7 |
+| EUR | IQD | buy | 1606.05 |
+| EUR | IQD | reference | 1616.757 |
+| EUR | IQD | sell | 1627.464 |
+| GBP | IQD | buy | 1918.125 |
+| GBP | IQD | reference | 1930.913 |
+| GBP | IQD | sell | 1943.7 |
+| INR | IQD | buy | 16.242 |
+| INR | IQD | reference | 16.35 |
+| INR | IQD | sell | 16.459 |
 | JOD | IQD | buy | 2118.644 |
 | JOD | IQD | reference | 2132.768 |
 | JOD | IQD | sell | 2146.893 |
-| JPY | IQD | buy | 9.257 |
-| JPY | IQD | reference | 9.319 |
-| JPY | IQD | sell | 9.38 |
-| NOK | IQD | buy | 149.318 |
-| NOK | IQD | reference | 150.313 |
-| NOK | IQD | sell | 151.309 |
+| JPY | IQD | buy | 9.278 |
+| JPY | IQD | reference | 9.339 |
+| JPY | IQD | sell | 9.401 |
+| NOK | IQD | buy | 150.754 |
+| NOK | IQD | reference | 151.759 |
+| NOK | IQD | sell | 152.764 |
 | OMR | IQD | buy | 3901.17 |
 | OMR | IQD | reference | 3927.178 |
 | OMR | IQD | sell | 3953.186 |
@@ -81,18 +81,18 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | SAR | IQD | buy | 400 |
 | SAR | IQD | reference | 402.667 |
 | SAR | IQD | sell | 405.333 |
-| SEK | IQD | buy | 141.736 |
-| SEK | IQD | reference | 142.681 |
-| SEK | IQD | sell | 143.626 |
-| TRY | IQD | buy | 29.221 |
-| TRY | IQD | reference | 29.416 |
-| TRY | IQD | sell | 29.611 |
+| SEK | IQD | buy | 142.804 |
+| SEK | IQD | reference | 143.756 |
+| SEK | IQD | sell | 144.708 |
+| TRY | IQD | buy | 29.161 |
+| TRY | IQD | reference | 29.356 |
+| TRY | IQD | sell | 29.55 |
 | USD | IQD | buy | 1500 |
 | USD | IQD | reference | 1510 |
 | USD | IQD | sell | 1520 |
-| XDR | IQD | buy | 1991.835 |
-| XDR | IQD | reference | 2005.114 |
-| XDR | IQD | sell | 2018.393 |
+| XDR | IQD | buy | 1993.305 |
+| XDR | IQD | reference | 2006.594 |
+| XDR | IQD | sell | 2019.882 |
 
 </details>
 
