@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-17 by Central Bank of Iraq — 57 rates. Updated 2026-12-20.</summary>
+<summary>Table as text: published 2026-12-17 by Central Bank of Iraq (the API currently flags this table as stale) — 57 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
